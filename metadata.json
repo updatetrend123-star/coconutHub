@@ -1,0 +1,8 @@
+{
+  "name": "Coconuthub Wholesale CRM & Ledger",
+  "description": "Premium organic tropical coconut cultivars showcase with dynamic carousel, nutrition attributes, seasonal batch reservations, and a wholesale Indian Rupee billing ledger with precise PDF generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
